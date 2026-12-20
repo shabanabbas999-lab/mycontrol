@@ -1,3 +1,3 @@
 blocked:shaban
-shaban:block
-all:block
+shaban=block
+all=block
