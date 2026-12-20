@@ -1,3 +1,5 @@
 blocked:shaban
 shaban=block
 all=block
+blocked:map generator
+map generator=block
